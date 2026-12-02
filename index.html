@@ -33,7 +33,7 @@ h3{margin:0 0 2px;font-size:17px;line-height:1.4;font-weight:800}
 .claim p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
 .k{font-weight:800;color:var(--accent)}
 .result{color:var(--ink)}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.row{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:auto;padding-top:8px}
 button{font:inherit;font-size:14px;font-weight:700;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:6px 14px;border-radius:999px;cursor:pointer;min-height:36px}
 button:hover{background:var(--ink);color:#1b1b1b}
 .detail{border-top:1px dashed var(--line);margin-top:8px;padding-top:10px}
@@ -57,6 +57,7 @@ section.block{padding:40px 0 8px}
 .links li{margin-bottom:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 footer{padding:28px 0 44px;color:var(--muted);border-top:1px solid var(--hair);margin-top:36px}
+footer p{margin:0 0 6px;font-size:14px}
 @media (max-width:1000px){.claims,.about{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--ink);padding-left:18px}.timeline li{padding-top:0;padding-bottom:12px}.timeline li::before{top:6px;left:-24px}}
 </style>
 </head>
@@ -163,7 +164,7 @@ footer{padding:28px 0 44px;color:var(--muted);border-top:1px solid var(--hair);m
   </div>
 </main>
 
-<footer><div class="wrap">© 권기일</div></footer>
+<footer><div class="wrap"><p class="notice">공개하지 않는 정보: 전화번호, 출신 학교명, 주소</p><p class="copy">© 권기일</p></div></footer>
 
 <script>
 document.querySelectorAll('.claim button').forEach(function(b){
