@@ -57,6 +57,10 @@ section.block{padding:40px 0 8px}
 .links li{margin-bottom:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 footer{padding:28px 0 44px;color:var(--muted);border-top:1px solid var(--hair);margin-top:36px}
+.gamebox{border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:760px}
+.gamebox p{margin:0;color:var(--muted)}
+.btn{display:inline-block;font-size:15px;font-weight:700;color:var(--ink);border:1px solid var(--ink);padding:8px 18px;border-radius:999px;text-decoration:none}
+.btn:hover{background:var(--ink);color:#1b1b1b}
 footer p{margin:0 0 6px;font-size:14px}
 @media (max-width:1000px){.claims,.about{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--ink);padding-left:18px}.timeline li{padding-top:0;padding-bottom:12px}.timeline li::before{top:6px;left:-24px}}
 </style>
@@ -72,6 +76,7 @@ footer p{margin:0 0 6px;font-size:14px}
       <ul>
         <li><a href="#strengths">장점</a></li>
         <li><a href="#hist">프로젝트 이력</a></li>
+        <li><a href="#game">게임</a></li>
         <li><a href="#contact">연락처</a></li>
         <li><a href="https://github.com/Kwon-Giil/QA" target="_blank" rel="noopener noreferrer">GitHub 포트폴리오<span class="sr"> (새 탭에서 열림)</span></a></li>
       </ul>
@@ -130,6 +135,14 @@ footer p{margin:0 0 6px;font-size:14px}
       </ol>
     </section>
 
+    <section class="block" aria-labelledby="game">
+      <h2 id="game" tabindex="-1">웹 게임</h2>
+      <div class="gamebox">
+        <p>2단계 과제로 Godot 엔진으로 만든 웹 게임입니다. 버튼을 누르면 게임 페이지가 새 탭에서 열립니다.</p>
+        <a class="btn" href="game/build/web/index.html" target="_blank" rel="noopener noreferrer">게임 열기<span class="sr"> (새 탭에서 열림)</span></a>
+      </div>
+    </section>
+
     <section class="block" aria-labelledby="about">
       <h2 id="about">기술 스택·관심 분야·연락처</h2>
       <div class="about">
@@ -158,6 +171,7 @@ footer p{margin:0 0 6px;font-size:14px}
       <ul class="links">
         <li><a href="https://github.com/Kwon-Giil/QA" target="_blank" rel="noopener noreferrer">GitHub 포트폴리오</a>: Playwright 테스트 시나리오와 GitHub Actions(Docker 실행) 구성 등 더 자세한 작업물이 있는 저장소로 이동합니다(새 탭).</li>
         <li><a href="https://play.google.com/store/apps/details?id=ai.moneymove.intergrate&amp;hl=ko" target="_blank" rel="noopener noreferrer">머니무브 구글 플레이 페이지</a>: 출시된 앱 페이지로 이동합니다(새 탭).</li>
+        <li><a href="game/build/web/index.html" target="_blank" rel="noopener noreferrer">웹 게임 열기</a>: 2단계 과제로 만든 게임 페이지로 이동합니다(새 탭).</li>
         <li><a href="mailto:kwoni19@naver.com?subject=%5B%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%5D%20%EA%B6%8C%EA%B8%B0%EC%9D%BC%EB%8B%98%EA%BB%98%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EA%B6%8C%EA%B8%B0%EC%9D%BC%EB%8B%98.%0A%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC%20%EB%B3%B4%EA%B3%A0%20%EC%97%B0%EB%9D%BD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A%28%ED%9A%8C%EC%82%AC%EB%AA%85/%EB%8B%B4%EB%8B%B9%EC%9E%90%EB%AA%85/%EB%AC%B8%EC%9D%98%20%EB%82%B4%EC%9A%A9%29%0A">이메일 보내기</a>: 메일 작성 창이 열리고 받는 사람과 제목이 미리 채워집니다.</li>
       </ul>
     </section>
