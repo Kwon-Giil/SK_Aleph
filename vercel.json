@@ -33,8 +33,12 @@
   ],
   "rewrites": [
     {
-      "source": "/api/auth/(.*)",
-      "destination": "/api/auth"
+      "source": "/api/passkey/(.*)",
+      "destination": "/api/passkey"
+    },
+    {
+      "source": "/api/private-notes/(.*)",
+      "destination": "/api/private-notes"
     }
   ]
 }
